@@ -1,0 +1,17 @@
+{
+  "split": "test",
+  "limit": null,
+  "candidate_k": 100,
+  "rrf_k": 60,
+  "batch_size": 32,
+  "model": "sentence-transformers/all-MiniLM-L6-v2",
+  "device": "cuda:0",
+  "documents": 5183,
+  "queries": 300,
+  "bm25_index_seconds": 0.9109015660000068,
+  "dense_encoding_seconds": 15.729309067000031,
+  "latency_definition": "Mean per-query retrieval time, excluding setup/model load; hybrid estimated by summing measured shared stages",
+  "max_seq_length": 256,
+  "numpy_version": "2.4.6",
+  "pandas_version": "2.2.3"
+}
