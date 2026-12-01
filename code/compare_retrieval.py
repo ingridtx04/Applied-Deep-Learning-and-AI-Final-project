@@ -27,7 +27,6 @@ methods = {
     "Hybrid": hybrid_search
 }
 
-
 for query in queries:
 
     print("\n" + "=" * 70)
