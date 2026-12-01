@@ -2,7 +2,7 @@
 """Compare lexical, dense, and hybrid retrieval methods."""
 
 from bm25_search import bm25_search
-from dense_search import dense_search
+from dense_retrieval import dense_search
 from hybrid_search import hybrid_search
 
 
