@@ -126,3 +126,7 @@ def main():
                 'numpy_version': np.__version__, 'pandas_version': pd.__version__}
     (out / f'scifact_{suffix}_metadata.json').write_text(json.dumps(metadata, indent=2))
     print('\n' + summary.round(4).to_string())
+
+
+if __name__ == "__main__":
+    main()
