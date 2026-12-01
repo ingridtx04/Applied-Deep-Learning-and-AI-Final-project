@@ -1,0 +1,8 @@
+# Raw datasets (downloaded by code/load_scifact.py)
+data/scifact/
+data/*.zip
+
+# Python
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
