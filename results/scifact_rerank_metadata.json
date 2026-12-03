@@ -1,0 +1,20 @@
+{
+  "limit": null,
+  "batch_size": 16,
+  "model": "BAAI/bge-base-en-v1.5",
+  "query_prefix": "Represent this sentence for searching relevant passages: ",
+  "reranker": "BAAI/bge-reranker-base",
+  "reranker_max_length": 512,
+  "rerank_depth": 50,
+  "dense_weight": 0.75,
+  "rrf_k": 10,
+  "candidate_k": 100,
+  "device": "cuda",
+  "documents": 5183,
+  "test_queries": 300,
+  "bm25_build_seconds": 1.055127180999989,
+  "embedding_seconds": 113.91120476900005,
+  "latency_definition": "Measured per query including retrieval and reranking; excludes setup",
+  "candidate_recall_at_50": 0.9593333333333334,
+  "previous_top10_match_rate": 1.0
+}
