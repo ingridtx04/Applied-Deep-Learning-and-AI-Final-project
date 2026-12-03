@@ -1,0 +1,16 @@
+{
+  "queries": 300,
+  "candidate_k": 100,
+  "filtered_candidate_count_histogram": {
+    "100": 300
+  },
+  "queries_with_full_filtered_candidate_pool": 300,
+  "queries_with_changed_top10": 0,
+  "queries_with_changed_top10_scores_or_ranks": 0,
+  "hybrid_recovers_both_baseline_misses": 5,
+  "hybrid_misses_both_baseline_hits": 0,
+  "hybrid_loses_single_baseline_hit": 23,
+  "all_three_miss": 33,
+  "hit_pattern_definition": "BM25, Dense, Hybrid; 1=at least one annotated relevant document in top 10",
+  "limitation": "Saved rankings contain top 10 only, not complete original candidate pools."
+}
