@@ -6,3 +6,8 @@ data/*.zip
 __pycache__/
 *.pyc
 .ipynb_checkpoints/
+
+# Cached document embeddings (built by code/demo_app.py)
+data/cache/
+cloudflared
+*.log
